@@ -19,7 +19,6 @@
     <img src="https://img.shields.io/badge/Netlify-Live%20Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo">
   </a>
   <br><br>
-  <b>🚀 Live Interactive Website:</b> <a href="https://vinayaknaturethemegridlayout.netlify.app/">https://vinayaknaturethemegridlayout.netlify.app/</a>
 </p>
 
 ---
